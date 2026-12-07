@@ -18,7 +18,7 @@ from scipy.io import wavfile
 from playwright.sync_api import sync_playwright
 from wde.codec import verify
 from wde.player_export import export_player
-from smoke_browser import wait_status, wait_condition, actual_play, render_real_graph
+from smoke_browser import wait_status, wait_condition, actual_play, render_real_graph, probe_live_audio
 
 ROOT=Path(__file__).resolve().parent.parent
 
@@ -193,9 +193,13 @@ def main():
     p.add_argument("--engine",choices=["chromium","firefox","webkit"],default="chromium")
     p.add_argument("--executable",type=Path)
     p.add_argument("--offline-audio-only",action="store_true")
+    p.add_argument("--probe-live-audio",action="store_true",
+                   help="probe real host output before allowing offline-only acceptance")
     p.add_argument("--screenshot-dir",type=Path)
     p.add_argument("--full-length",action="store_true")
     a=p.parse_args()
+    if a.probe_live_audio and a.offline_audio_only:
+        p.error("--probe-live-audio and --offline-audio-only are mutually exclusive")
     subprocess.run(["node",str(ROOT/"tools/build_web.mjs")],check=True,capture_output=True)
     dist=ROOT/"dist/web"
     cases=[]
@@ -204,16 +208,20 @@ def main():
         kw={"headless":True}
         if a.executable:kw["executable_path"]=str(a.executable.resolve())
         with getattr(playwright,a.engine).launch(**kw) as b:
+            probe=probe_live_audio(b) if a.probe_live_audio else None
+            live=not a.offline_audio_only and (probe is None or probe["available"])
+            if probe is not None:
+                print("Independent host audio probe: "+json.dumps(probe),flush=True)
             with server(dist,eo=True) as url:
                 cases.append(checks(b,url+"/",work,case="desktop",full=True,
-                    live=not a.offline_audio_only,screenshots=a.screenshot_dir))
+                    live=live,screenshots=a.screenshot_dir))
                 if a.full_length:cases.append(full_length(b,url+"/",work))
             with server(dist.parent) as url:
-                cases.append(checks(b,url+"/web/",work,case="mobile",live=not a.offline_audio_only,screenshots=a.screenshot_dir))
+                cases.append(checks(b,url+"/web/",work,case="mobile",live=live,screenshots=a.screenshot_dir))
             offline=work/"wdε-workbench.html"
             export_player(offline)
-            cases.append(checks(b,offline.as_uri(),work,case="standalone",live=not a.offline_audio_only))
-            print(json.dumps(dict(engine=a.engine,browser_version=b.version,status="PASS",cases=cases),ensure_ascii=False,indent=2))
+            cases.append(checks(b,offline.as_uri(),work,case="standalone",live=live))
+            print(json.dumps(dict(engine=a.engine,browser_version=b.version,status="PASS" if live else "PASS_OFFLINE_ONLY",host_audio_probe=probe,cases=cases),ensure_ascii=False,indent=2))
 
 
 if __name__=="__main__":main()

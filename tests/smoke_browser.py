@@ -40,9 +40,66 @@ def wait_button(page, value):
         value,timeout=15000)
 
 
+def probe_live_audio(browser):
+    """Probe the real host audio clock independently of the wdε application.
+
+    Only an explicit unavailable output device permits offline acceptance.
+    A running but stalled clock or unexpected error remains a failure.
+    """
+    page = browser.new_page()
+    try:
+        page.set_content('<button id="probe">Start silent audio probe</button>')
+        page.evaluate("""() => {
+          window.probeResult = null;
+          document.querySelector('#probe').onclick = async () => {
+            let ctx, timer;
+            try {
+              const Audio = globalThis.AudioContext || globalThis.webkitAudioContext;
+              if (!Audio) throw Error('Web Audio unavailable');
+              ctx = new Audio();
+              const source = ctx.createOscillator(), gain = ctx.createGain();
+              gain.gain.value = 0;
+              source.connect(gain); gain.connect(ctx.destination); source.start();
+              const resumed = await Promise.race([
+                ctx.resume().then(() => true, err => ({error: err.name, message: err.message})),
+                new Promise(resolve => { timer = setTimeout(() => resolve(false), 8000); })
+              ]);
+              if (resumed === false || (resumed === true && ctx.state !== 'running')) {
+                window.probeResult = {available: false, state: ctx.state, reason: 'resume did not enter running'};
+              } else if (resumed !== true) {
+                const deviceErrors = ['NotSupportedError', 'AbortError', 'OperationError'];
+                window.probeResult = {available: false, state: ctx.state,
+                  reason: resumed.message, error: resumed.error, unexpected: !deviceErrors.includes(resumed.error)};
+              } else {
+                const initial = ctx.currentTime;
+                await new Promise(resolve => setTimeout(resolve, 350));
+                window.probeResult = {available: ctx.currentTime > initial, state: ctx.state,
+                  advance: ctx.currentTime - initial, unexpected: ctx.currentTime <= initial};
+              }
+            } catch (err) {
+              window.probeResult = {available: false, unexpected: true, reason: String(err)};
+            } finally {
+              clearTimeout(timer);
+              if (ctx) void ctx.close().catch(() => {});
+            }
+          };
+        }""")
+        page.locator("#probe").click()
+        wait_condition(page, "window.probeResult !== null", timeout=15000)
+        probe = page.evaluate("window.probeResult")
+        if probe.get("unexpected"):
+            raise RuntimeError(f"unexpected host audio probe failure: {probe}")
+        return probe
+    finally:
+        page.close()
+
+
 def actual_play(page, *, seek=False):
     page.locator("#play").click()
-    wait_button(page, "暂停")
+    try:
+        wait_button(page, "暂停")
+    except TimeoutError as exc:
+        raise TimeoutError(f"playback start failed: {page.locator('#playStatus').inner_text()}") from exc
     wait_condition(page,"Number(document.querySelector('#seek').value) > 0", timeout=15000)
     # Explicit Web Audio state, not just a changed button.
     assert page.evaluate("context.state") == "running"
@@ -220,6 +277,8 @@ def main():
     parser.add_argument("--vocal-wde", type=Path)
     parser.add_argument("--vocal-reference", type=Path)
     parser.add_argument("--screenshot-dir", type=Path)
+    parser.add_argument("--probe-live-audio", action="store_true",
+                        help="test the independent real audio clock before accepting offline-only on an unavailable host")
     parser.add_argument("--offline-audio-only", action="store_true",
                         help="actual OfflineAudioContext and UI checks, not live playback acceptance")
     parser.add_argument("--expect-device-error", action="store_true",
@@ -228,6 +287,8 @@ def main():
                         help="record the actual test device/backend (not evidence of physical listening)")
     args = parser.parse_args()
     executable = args.executable or os.getenv(args.engine.upper() + "_PATH")
+    if args.probe_live_audio and args.offline_audio_only:
+        parser.error("--probe-live-audio and --offline-audio-only are mutually exclusive")
     if args.expect_device_error and not args.offline_audio_only:
         parser.error("--expect-device-error requires --offline-audio-only")
     if bool(args.vocal_wde) != bool(args.vocal_reference):
@@ -251,6 +312,11 @@ def main():
             ua_page = browser.new_page()
             ua = ua_page.evaluate("navigator.userAgent")
             ua_page.close()
+            probe = probe_live_audio(browser) if args.probe_live_audio else None
+            live = not args.offline_audio_only and (probe is None or probe["available"])
+            device_error = args.expect_device_error or (probe is not None and not probe["available"])
+            if probe is not None:
+                print("Independent host audio probe: " + json.dumps(probe), flush=True)
             screenshots = args.screenshot_dir
             if screenshots:
                 screenshots.mkdir(parents=True, exist_ok=True)
@@ -258,13 +324,14 @@ def main():
                 acceptance(browser, player_index(), demo, ref, bad, screenshots,
                            "packaged-desktop", long_file=args.long_file,
                            vocal=args.vocal_wde, vocal_ref=args.vocal_reference,
-                           live=not args.offline_audio_only, expect_device_error=args.expect_device_error),
+                           live=live, expect_device_error=device_error),
                 acceptance(browser, standalone, demo, ref, bad, None, "standalone-mobile",
-                           live=not args.offline_audio_only),
+                           live=live),
             ]
             print(json.dumps({"engine": args.engine, "version": browser.version,
                               "user_agent": ua, "audio_backend": args.audio_backend_label,
-                              "status": "PASS_OFFLINE_ONLY" if args.offline_audio_only else "PASS",
+                              "status": "PASS" if live else "PASS_OFFLINE_ONLY",
+                              "host_audio_probe": probe,
                               "cases": cases},
                              ensure_ascii=False, indent=2))
 

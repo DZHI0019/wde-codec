@@ -19,3 +19,12 @@ The independent LAME research module retains its opt-in extreme policy, upstream
 source and license. The Linux/macOS native MP3 workflow is configured but remote
 CI success must be checked on GitHub after publishing. Browser acceptance is
 headless digital playback, not physical speaker measurement or listener assessment.
+
+Follow-up: Windows 11 Playwright Firefox 159.0 passed both real transport
+and web acceptance (2 offline-player and 3 web cases with live playback).
+The initial hosted Windows Firefox job could not enter playback. Its CI
+now probes the real Web Audio clock independently of wdε; only an explicit
+unavailable device permits `PASS_OFFLINE_ONLY`. The error recovery path,
+digital graph, encoding, downloads and UI must still pass. Every other
+browser matrix job requires real playback. This is a test-environment
+distinction, not an assertion of physical audio output.

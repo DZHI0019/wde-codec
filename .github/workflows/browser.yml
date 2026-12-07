@@ -45,7 +45,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: python tests/smoke_browser.py --engine ${{ matrix.engine }}
-      - run: python tests/smoke_web.py --engine ${{ matrix.engine }}
+      - if: runner.os != 'Windows' || matrix.engine != 'firefox'
+        run: python tests/smoke_browser.py --engine ${{ matrix.engine }}
+      - if: runner.os != 'Windows' || matrix.engine != 'firefox'
+        run: python tests/smoke_web.py --engine ${{ matrix.engine }}
+      # Windows hosted Firefox may lack a clocked Web Audio output device.
+      # Probe actual output independently. If unavailable, verify app error
+      # handling and still run all offline digital-graph and UI checks.
+      - if: runner.os == 'Windows' && matrix.engine == 'firefox'
+        run: python tests/smoke_browser.py --engine firefox --probe-live-audio
+      - if: runner.os == 'Windows' && matrix.engine == 'firefox'
+        run: python tests/smoke_web.py --engine firefox --probe-live-audio
       - if: runner.os == 'Linux' && matrix.engine == 'chromium'
         run: python tests/ui_visual.py
