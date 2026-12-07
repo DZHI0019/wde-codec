@@ -1,0 +1,67 @@
+{
+  "engine": "firefox",
+  "version": "153.0",
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0",
+  "audio_backend": "No output device; actual OfflineAudioContext; live unavailable",
+  "status": "PASS_OFFLINE_ONLY",
+  "cases": [
+    {
+      "case": "packaged-desktop",
+      "seconds": 21.828,
+      "page_errors": 0,
+      "external_requests": 0,
+      "digital_graph": {
+        "peak": 0.00836191140115261,
+        "rms": 0.002214777824729949,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.06088840588927269,
+        "input_rms": 0.01481274821469392
+      },
+      "live_playback": false,
+      "device_error_verified": true,
+      "vocal_load_seconds": 1.264,
+      "vocal_graph": {
+        "peak": 0.011752951890230179,
+        "rms": 0.0023864733144682107,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.1258925348520279,
+        "input_rms": 0.014619491165786341
+      },
+      "reference_graph": {
+        "peak": 0.010730179026722908,
+        "rms": 0.0023695854820787684,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.1258925348520279,
+        "input_rms": 0.01484894197227842
+      },
+      "long_load_seconds": 10.551,
+      "long_graph": {
+        "peak": 0.00866395328193903,
+        "rms": 0.0021898295754624346,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.06067788973450661,
+        "input_rms": 0.012922857953783288
+      }
+    },
+    {
+      "case": "standalone-mobile",
+      "seconds": 0.608,
+      "page_errors": 0,
+      "external_requests": 0,
+      "digital_graph": {
+        "peak": 0.00836191140115261,
+        "rms": 0.002214777824729949,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.06088840588927269,
+        "input_rms": 0.01481274821469392
+      },
+      "live_playback": false,
+      "device_error_verified": false
+    }
+  ]
+}

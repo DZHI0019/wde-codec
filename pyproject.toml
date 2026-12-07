@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wde-codec"
+version = "0.4.0rc1"
+description = "wdε: an experimental reverse-fidelity transform audio codec and browser workbench"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Topic :: Multimedia :: Sound/Audio :: Conversion"]
+
+[project.scripts]
+wde = "wde.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+wde = ["player/*.html", "player/*.js", "player/*.css", "player/fonts/*.ttf", "player/fonts/*.txt"]

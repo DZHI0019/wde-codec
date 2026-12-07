@@ -1,0 +1,977 @@
+{
+  "metric_scope": "native converted source, common stereo source-rate before preview, and common stereo after conservative preview; no listener judgments; null when denominator is zero",
+  "clip_count": 10,
+  "profile_count": 30,
+  "clips": [
+    {
+      "name": "original-melody",
+      "source_sha256": "bfd6a3cadc3e7a885531b8540024bc6b1016537f3f81c05f4820ba7f9992fbdd",
+      "source_rate": 44100,
+      "source_channels": 2,
+      "source_samples": 176400,
+      "source_duration_s": 4.0,
+      "profiles": [
+        {
+          "profile": 0,
+          "file_bytes": 65037,
+          "actual_kbps": 130.074,
+          "stream_sha256": "2b94779736001096e5aef5fa9ed5fe19875703dd90948928548094b3f9725cad",
+          "native_rate": 8000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 32000,
+            "rmse": 1.1113734176370256e-06,
+            "relative_l2": 0.00012353019570772542,
+            "cosine": 0.9999999923704284
+          },
+          "common_stereo_raw": {
+            "samples_compared": 176400,
+            "rmse": 0.0007289674094987956,
+            "relative_l2": 0.08085667838208903,
+            "cosine": 0.9967285765292964
+          },
+          "common_stereo_preview": {
+            "samples_compared": 176400,
+            "rmse": 0.0025596128665393483,
+            "relative_l2": 0.08094216979259555,
+            "cosine": 0.9967287986473065
+          },
+          "python_js_max_abs": 6.800116025829084e-16,
+          "preview_peak": 0.07650990325632497,
+          "preview_rms": 0.03162275369613829
+        },
+        {
+          "profile": 1,
+          "file_bytes": 162045,
+          "actual_kbps": 324.09,
+          "stream_sha256": "b55b9eb0f41fc14c08f97e4d05579e78290529a558cf1a99a6d393da92861429",
+          "native_rate": 20000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 80000,
+            "rmse": 0.004953563517332821,
+            "relative_l2": 0.5509932661809965,
+            "cosine": 0.999833821852808
+          },
+          "common_stereo_raw": {
+            "samples_compared": 176400,
+            "rmse": 0.005000865612699409,
+            "relative_l2": 0.554693361059995,
+            "cosine": 0.9965628317184053
+          },
+          "common_stereo_preview": {
+            "samples_compared": 176400,
+            "rmse": 0.015576820951768572,
+            "relative_l2": 0.4925829615833935,
+            "cosine": 0.9965630462992274
+          },
+          "python_js_max_abs": 1.6859343782149594e-16,
+          "preview_peak": 0.040345469527268286,
+          "preview_rms": 0.016151546686910302
+        },
+        {
+          "profile": 2,
+          "file_bytes": 713133,
+          "actual_kbps": 1426.266,
+          "stream_sha256": "16acefa0ae9b8d4abbf1a593d2ef10ec9d37342501bb387c6a28454699b284bb",
+          "native_rate": 44100,
+          "native_channels": 2,
+          "native_raw": {
+            "samples_compared": 176400,
+            "rmse": 0.006203011137446399,
+            "relative_l2": 0.6880347049888906,
+            "cosine": 0.9439540513970097
+          },
+          "common_stereo_raw": {
+            "samples_compared": 176400,
+            "rmse": 0.006203011137446399,
+            "relative_l2": 0.6880347049888906,
+            "cosine": 0.9439540513970097
+          },
+          "common_stereo_preview": {
+            "samples_compared": 176400,
+            "rmse": 0.020444961158386513,
+            "relative_l2": 0.6465272694626457,
+            "cosine": 0.9439566473824106
+          },
+          "python_js_max_abs": 4.9439619065339e-17,
+          "preview_peak": 0.04834131900997955,
+          "preview_rms": 0.012270649174190816
+        }
+      ]
+    },
+    {
+      "name": "original-chords",
+      "source_sha256": "b8c214a39999b944c1a27fc0573a537fb5db02812379fefcd2c747106263a4e6",
+      "source_rate": 44100,
+      "source_channels": 2,
+      "source_samples": 176400,
+      "source_duration_s": 4.0,
+      "profiles": [
+        {
+          "profile": 0,
+          "file_bytes": 65037,
+          "actual_kbps": 130.074,
+          "stream_sha256": "a4b8c49c7d23e56f096c232451b979ab28b22f98f4e10c7c386ed9a5a0480727",
+          "native_rate": 8000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 32000,
+            "rmse": 2.5545331583639795e-07,
+            "relative_l2": 5.7174941781612994e-05,
+            "cosine": 0.9999999983655976
+          },
+          "common_stereo_raw": {
+            "samples_compared": 176400,
+            "rmse": 0.0044632891571929475,
+            "relative_l2": 0.707110432404331,
+            "cosine": 0.7071046814448178
+          },
+          "common_stereo_preview": {
+            "samples_compared": 176400,
+            "rmse": 0.01769123964188795,
+            "relative_l2": 0.7071534607635226,
+            "cosine": 0.7071054277533241
+          },
+          "python_js_max_abs": 3.720981855970251e-16,
+          "preview_peak": 0.09060945463423567,
+          "preview_rms": 0.01787163381224748
+        },
+        {
+          "profile": 1,
+          "file_bytes": 162045,
+          "actual_kbps": 324.09,
+          "stream_sha256": "163568b05b7e98dacb7f898d956d5d38da89dfb0ec967a195c2e332c43362d2f",
+          "native_rate": 20000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 80000,
+            "rmse": 0.0024579439935473605,
+            "relative_l2": 0.5504481920079484,
+            "cosine": 0.9999190759592621
+          },
+          "common_stereo_raw": {
+            "samples_compared": 176400,
+            "rmse": 0.005093860351237387,
+            "relative_l2": 0.8070106302133623,
+            "cosine": 0.7070474865526271
+          },
+          "common_stereo_preview": {
+            "samples_compared": 176400,
+            "rmse": 0.020154160159884867,
+            "relative_l2": 0.8056012124837151,
+            "cosine": 0.7070480400760195
+          },
+          "python_js_max_abs": 7.632783294297951e-17,
+          "preview_peak": 0.04055909909360027,
+          "preview_rms": 0.008030837692607878
+        },
+        {
+          "profile": 2,
+          "file_bytes": 713133,
+          "actual_kbps": 1426.266,
+          "stream_sha256": "bdebc009df3b076b484353acc282d840f4a489d55db80e26f01e590f3608da69",
+          "native_rate": 44100,
+          "native_channels": 2,
+          "native_raw": {
+            "samples_compared": 176400,
+            "rmse": 0.004176338861802298,
+            "relative_l2": 0.661649441573111,
+            "cosine": 0.9193283469146984
+          },
+          "common_stereo_raw": {
+            "samples_compared": 176400,
+            "rmse": 0.004176338861802298,
+            "relative_l2": 0.661649441573111,
+            "cosine": 0.9193283469146984
+          },
+          "common_stereo_preview": {
+            "samples_compared": 176400,
+            "rmse": 0.01648115736571567,
+            "relative_l2": 0.6587841047022464,
+            "cosine": 0.9193292064052869
+          },
+          "python_js_max_abs": 4.575333167888829e-17,
+          "preview_peak": 0.05941953794976653,
+          "preview_rms": 0.009781125523453688
+        }
+      ]
+    },
+    {
+      "name": "edge-silence",
+      "source_sha256": "4057d79667b576cff0a0c2a32dc8c1eb80c2cdedf9b52d1de53d37c02b2e647c",
+      "source_rate": 44100,
+      "source_channels": 2,
+      "source_samples": 44100,
+      "source_duration_s": 1.0,
+      "profiles": [
+        {
+          "profile": 0,
+          "file_bytes": 17049,
+          "actual_kbps": 136.392,
+          "stream_sha256": "a42b4a32be1cf4a005892ed822572c49b04f5db06ab78f92d05e12839b01812c",
+          "native_rate": 8000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 8000,
+            "rmse": 0.0,
+            "relative_l2": null,
+            "cosine": null
+          },
+          "common_stereo_raw": {
+            "samples_compared": 44100,
+            "rmse": 0.0,
+            "relative_l2": null,
+            "cosine": null
+          },
+          "common_stereo_preview": {
+            "samples_compared": 44100,
+            "rmse": 0.0,
+            "relative_l2": null,
+            "cosine": null
+          },
+          "python_js_max_abs": 0.0,
+          "preview_peak": 0.0,
+          "preview_rms": 0.0
+        },
+        {
+          "profile": 1,
+          "file_bytes": 41301,
+          "actual_kbps": 330.408,
+          "stream_sha256": "7266e9423567b5aa2420a40211a969dc18bdf20fcb7a41584b63123a5e23b1b8",
+          "native_rate": 20000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 20000,
+            "rmse": 0.0,
+            "relative_l2": null,
+            "cosine": null
+          },
+          "common_stereo_raw": {
+            "samples_compared": 44100,
+            "rmse": 0.0,
+            "relative_l2": null,
+            "cosine": null
+          },
+          "common_stereo_preview": {
+            "samples_compared": 44100,
+            "rmse": 0.0,
+            "relative_l2": null,
+            "cosine": null
+          },
+          "python_js_max_abs": 0.0,
+          "preview_peak": 0.0,
+          "preview_rms": 0.0
+        },
+        {
+          "profile": 2,
+          "file_bytes": 179589,
+          "actual_kbps": 1436.712,
+          "stream_sha256": "7776e534599838fd5f2a9ca3cd8e65f90eb35a7ad6b77ca17a58f8140bfa2f13",
+          "native_rate": 44100,
+          "native_channels": 2,
+          "native_raw": {
+            "samples_compared": 44100,
+            "rmse": 0.0,
+            "relative_l2": null,
+            "cosine": null
+          },
+          "common_stereo_raw": {
+            "samples_compared": 44100,
+            "rmse": 0.0,
+            "relative_l2": null,
+            "cosine": null
+          },
+          "common_stereo_preview": {
+            "samples_compared": 44100,
+            "rmse": 0.0,
+            "relative_l2": null,
+            "cosine": null
+          },
+          "python_js_max_abs": 0.0,
+          "preview_peak": 0.0,
+          "preview_rms": 0.0
+        }
+      ]
+    },
+    {
+      "name": "edge-antiphase",
+      "source_sha256": "c42afa47d84a8585fe765c7aeafbb7e5a7e8f812617342d550b58b0f13e33e3f",
+      "source_rate": 44100,
+      "source_channels": 2,
+      "source_samples": 44100,
+      "source_duration_s": 1.0,
+      "profiles": [
+        {
+          "profile": 0,
+          "file_bytes": 17049,
+          "actual_kbps": 136.392,
+          "stream_sha256": "a42b4a32be1cf4a005892ed822572c49b04f5db06ab78f92d05e12839b01812c",
+          "native_rate": 8000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 8000,
+            "rmse": 0.0,
+            "relative_l2": null,
+            "cosine": null
+          },
+          "common_stereo_raw": {
+            "samples_compared": 44100,
+            "rmse": 0.014141938232462514,
+            "relative_l2": 1.0,
+            "cosine": null
+          },
+          "common_stereo_preview": {
+            "samples_compared": 44100,
+            "rmse": 0.03162195157452185,
+            "relative_l2": 1.0,
+            "cosine": null
+          },
+          "python_js_max_abs": 0.0,
+          "preview_peak": 0.0,
+          "preview_rms": 0.0
+        },
+        {
+          "profile": 1,
+          "file_bytes": 41301,
+          "actual_kbps": 330.408,
+          "stream_sha256": "7266e9423567b5aa2420a40211a969dc18bdf20fcb7a41584b63123a5e23b1b8",
+          "native_rate": 20000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 20000,
+            "rmse": 0.0,
+            "relative_l2": null,
+            "cosine": null
+          },
+          "common_stereo_raw": {
+            "samples_compared": 44100,
+            "rmse": 0.014141938232462514,
+            "relative_l2": 1.0,
+            "cosine": null
+          },
+          "common_stereo_preview": {
+            "samples_compared": 44100,
+            "rmse": 0.03162195157452185,
+            "relative_l2": 1.0,
+            "cosine": null
+          },
+          "python_js_max_abs": 0.0,
+          "preview_peak": 0.0,
+          "preview_rms": 0.0
+        },
+        {
+          "profile": 2,
+          "file_bytes": 179589,
+          "actual_kbps": 1436.712,
+          "stream_sha256": "75b56a97dd0e70b3fd4cf30026c0dca037b06d3e32df76ad669b7fea5deda4ae",
+          "native_rate": 44100,
+          "native_channels": 2,
+          "native_raw": {
+            "samples_compared": 44100,
+            "rmse": 0.009504450394566967,
+            "relative_l2": 0.6720755131534731,
+            "cosine": 0.9647803109716665
+          },
+          "common_stereo_raw": {
+            "samples_compared": 44100,
+            "rmse": 0.009504450394566967,
+            "relative_l2": 0.6720755131534731,
+            "cosine": 0.9647803109716665
+          },
+          "common_stereo_preview": {
+            "samples_compared": 44100,
+            "rmse": 0.013725296896374486,
+            "relative_l2": 0.43404332158401926,
+            "cosine": 0.9647801831494296
+          },
+          "python_js_max_abs": 3.0357660829594124e-17,
+          "preview_peak": 0.03723258156071658,
+          "preview_rms": 0.0195908979686109
+        }
+      ]
+    },
+    {
+      "name": "edge-tail257",
+      "source_sha256": "bd258b3a8944056d98f63cd9a12293fde28d5d9448424572170d4a57395f7969",
+      "source_rate": 44100,
+      "source_channels": 2,
+      "source_samples": 257,
+      "source_duration_s": 0.00582766439909297,
+      "profiles": [
+        {
+          "profile": 0,
+          "file_bytes": 1053,
+          "actual_kbps": 1433.8723404255318,
+          "stream_sha256": "11db1a4d714d16fe3b5b524d51d61ad249c80220b837523123bd0d1e422b9004",
+          "native_rate": 8000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 47,
+            "rmse": 2.905580362171795e-07,
+            "relative_l2": 2.3179991750142502e-05,
+            "cosine": 0.9999999997317095
+          },
+          "common_stereo_raw": {
+            "samples_compared": 257,
+            "rmse": 0.0018201449614766824,
+            "relative_l2": 0.14325432256034892,
+            "cosine": 0.9896874287321881
+          },
+          "common_stereo_preview": {
+            "samples_compared": 257,
+            "rmse": 0.004554062366926061,
+            "relative_l2": 0.14400988723051955,
+            "cosine": 0.9896929265679777
+          },
+          "python_js_max_abs": 3.677613769070831e-16,
+          "preview_peak": 0.04416028321176794,
+          "preview_rms": 0.03162215633742184
+        },
+        {
+          "profile": 1,
+          "file_bytes": 1053,
+          "actual_kbps": 1440.0,
+          "stream_sha256": "f02173dc2651acb56ad3ce67b4830e82dc4420fd6f70fb0e4371a89b3a6e84ca",
+          "native_rate": 20000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 117,
+            "rmse": 0.006905339136984508,
+            "relative_l2": 0.5499630445362675,
+            "cosine": 0.9996559403983715
+          },
+          "common_stereo_raw": {
+            "samples_compared": 257,
+            "rmse": 0.007145354163269965,
+            "relative_l2": 0.5623743667551399,
+            "cosine": 0.9895764009398837
+          },
+          "common_stereo_preview": {
+            "samples_compared": 257,
+            "rmse": 0.009757082528688866,
+            "relative_l2": 0.3085413069570659,
+            "cosine": 0.989737791962251
+          },
+          "python_js_max_abs": 5.637851296924623e-17,
+          "preview_peak": 0.032532731101413005,
+          "preview_rms": 0.022604777127714727
+        },
+        {
+          "profile": 2,
+          "file_bytes": 3117,
+          "actual_kbps": 4278.901167315175,
+          "stream_sha256": "b2f2fb436216c502eaebe38712e4aa4f501bc1c5eb64d10533de64324ce43fe2",
+          "native_rate": 44100,
+          "native_channels": 2,
+          "native_raw": {
+            "samples_compared": 257,
+            "rmse": 0.008092893864978388,
+            "relative_l2": 0.6369503818199784,
+            "cosine": 0.9584777247719451
+          },
+          "common_stereo_raw": {
+            "samples_compared": 257,
+            "rmse": 0.008092893864978388,
+            "relative_l2": 0.6369503818199784,
+            "cosine": 0.9584777247719451
+          },
+          "common_stereo_preview": {
+            "samples_compared": 257,
+            "rmse": 0.013844281283991084,
+            "relative_l2": 0.4377878970157542,
+            "cosine": 0.9586673772746276
+          },
+          "python_js_max_abs": 1.3097162243624894e-16,
+          "preview_peak": 0.04092532120731224,
+          "preview_rms": 0.019794555547656703
+        }
+      ]
+    },
+    {
+      "name": "singing-amazing-grace",
+      "source_sha256": "11041ce3524760ae18b790a29780dc0d08e9079ca085ee7eb283c6074cfc33eb",
+      "source_rate": 44100,
+      "source_channels": 2,
+      "source_samples": 1058400,
+      "source_duration_s": 24.0,
+      "profiles": [
+        {
+          "profile": 0,
+          "file_bytes": 387537,
+          "actual_kbps": 129.179,
+          "stream_sha256": "957e4bde7749d4381ed52fdeb4fb9b10103279a41dd20915fe9747903c622035",
+          "native_rate": 8000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 192000,
+            "rmse": 4.6827124486647205e-06,
+            "relative_l2": 9.249450214976387e-05,
+            "cosine": 0.999999995722414
+          },
+          "common_stereo_raw": {
+            "samples_compared": 1058400,
+            "rmse": 0.014277137653363935,
+            "relative_l2": 0.27153034409068005,
+            "cosine": 0.9624302458303466
+          },
+          "common_stereo_preview": {
+            "samples_compared": 1058400,
+            "rmse": 0.005082424863590384,
+            "relative_l2": 0.33346839210794016,
+            "cosine": 0.9641498762897163
+          },
+          "python_js_max_abs": 1.1102230246251565e-14,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.01776146947222723
+        },
+        {
+          "profile": 1,
+          "file_bytes": 968037,
+          "actual_kbps": 322.679,
+          "stream_sha256": "ff3072290ff0d2a9e45cb8c565bd1c5a8989da079261bc338bcca78883415a50",
+          "native_rate": 20000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 480000,
+            "rmse": 0.027899366917876922,
+            "relative_l2": 0.5504985903875063,
+            "cosine": 0.9992463561679559
+          },
+          "common_stereo_raw": {
+            "samples_compared": 1058400,
+            "rmse": 0.03122480856616557,
+            "relative_l2": 0.5938503375106756,
+            "cosine": 0.9627573682503591
+          },
+          "common_stereo_preview": {
+            "samples_compared": 1058400,
+            "rmse": 0.005041706447865957,
+            "relative_l2": 0.33079677275590974,
+            "cosine": 0.963719185719042
+          },
+          "python_js_max_abs": 2.8449465006019636e-15,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.01765915421123969
+        },
+        {
+          "profile": 2,
+          "file_bytes": 4268373,
+          "actual_kbps": 1422.791,
+          "stream_sha256": "61b7565b190e8bbc1d25e3ecfc4e7de62e384cb5f6034d8a7fcc5c467dc0732d",
+          "native_rate": 44100,
+          "native_channels": 2,
+          "native_raw": {
+            "samples_compared": 1058400,
+            "rmse": 0.03723512284421159,
+            "relative_l2": 0.7081577528788008,
+            "cosine": 0.8797176842090924
+          },
+          "common_stereo_raw": {
+            "samples_compared": 1058400,
+            "rmse": 0.03723512284421159,
+            "relative_l2": 0.7081577528788008,
+            "cosine": 0.8797176842090924
+          },
+          "common_stereo_preview": {
+            "samples_compared": 1058400,
+            "rmse": 0.0072389155041180705,
+            "relative_l2": 0.47496019686519886,
+            "cosine": 0.8831037864245647
+          },
+          "python_js_max_abs": 1.1570605584765303e-15,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.01458561192788812
+        }
+      ]
+    },
+    {
+      "name": "narration-garth",
+      "source_sha256": "dc665cc4d4ff32548d159f56fdd92ee2ffdeca8ac14efe3c2562c782d7a50e1f",
+      "source_rate": 16000,
+      "source_channels": 1,
+      "source_samples": 237440,
+      "source_duration_s": 14.84,
+      "profiles": [
+        {
+          "profile": 0,
+          "file_bytes": 239961,
+          "actual_kbps": 129.3590296495957,
+          "stream_sha256": "7c89ff9b138d0576ee594800579366321f6b7151d5a17ff0a1a453ef236c87f7",
+          "native_rate": 8000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 118720,
+            "rmse": 9.537002402208122e-06,
+            "relative_l2": 8.514026854662224e-05,
+            "cosine": 0.999999996375642
+          },
+          "common_stereo_raw": {
+            "samples_compared": 237440,
+            "rmse": 0.006876484752971045,
+            "relative_l2": 0.06128728522314508,
+            "cosine": 0.9981202691089288
+          },
+          "common_stereo_preview": {
+            "samples_compared": 237440,
+            "rmse": 0.000239123463108457,
+            "relative_l2": 0.013154020876120394,
+            "cosine": 0.9999174660771261
+          },
+          "python_js_max_abs": 2.408490074046199e-14,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.018221001118370897
+        },
+        {
+          "profile": 1,
+          "file_bytes": 599097,
+          "actual_kbps": 322.9633423180593,
+          "stream_sha256": "58f8dbe4903e83f8b194fd823ebc9fb099ed9921667c96b672ce88ac848ec6ae",
+          "native_rate": 20000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 296800,
+            "rmse": 0.06177272271510753,
+            "relative_l2": 0.5504118890529571,
+            "cosine": 0.9989410454869758
+          },
+          "common_stereo_raw": {
+            "samples_compared": 237440,
+            "rmse": 0.06172997291010071,
+            "relative_l2": 0.5501739031594258,
+            "cosine": 0.9989536865224374
+          },
+          "common_stereo_preview": {
+            "samples_compared": 237440,
+            "rmse": 0.0008428955230033036,
+            "relative_l2": 0.04636711580638585,
+            "cosine": 0.9992895869859312
+          },
+          "python_js_max_abs": 8.56259507742152e-15,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.017669908797976763
+        },
+        {
+          "profile": 2,
+          "file_bytes": 2639877,
+          "actual_kbps": 1423.1142857142856,
+          "stream_sha256": "9c2972043d9fff528076e50500fa7640e3d1a1960fe075ee2f19cf239d0288a9",
+          "native_rate": 44100,
+          "native_channels": 2,
+          "native_raw": {
+            "samples_compared": 654444,
+            "rmse": 0.079170460902535,
+            "relative_l2": 0.7054233222050724,
+            "cosine": 0.881619872372304
+          },
+          "common_stereo_raw": {
+            "samples_compared": 237440,
+            "rmse": 0.07913291191856761,
+            "relative_l2": 0.7052791531597377,
+            "cosine": 0.8816234239060526
+          },
+          "common_stereo_preview": {
+            "samples_compared": 237440,
+            "rmse": 0.008694081282622152,
+            "relative_l2": 0.47825556389850854,
+            "cosine": 0.8828156202353092
+          },
+          "python_js_max_abs": 3.4447271424209447e-15,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.01767889664787311
+        }
+      ]
+    },
+    {
+      "name": "narration-heather",
+      "source_sha256": "570c3c4c5ac6138bdb9809a8e0b5664d64cbfeaabb915ba2e540883184781551",
+      "source_rate": 16000,
+      "source_channels": 1,
+      "source_samples": 222561,
+      "source_duration_s": 13.9100625,
+      "profiles": [
+        {
+          "profile": 0,
+          "file_bytes": 224997,
+          "actual_kbps": 129.4004187597164,
+          "stream_sha256": "05f04973244da66fef9bfc94956fdb42fdb1bab22d9cf6685ec4bd01b4e05552",
+          "native_rate": 8000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 111281,
+            "rmse": 3.0811247235163204e-06,
+            "relative_l2": 8.317933604997769e-05,
+            "cosine": 0.9999999965406458
+          },
+          "common_stereo_raw": {
+            "samples_compared": 222561,
+            "rmse": 0.00627693014917696,
+            "relative_l2": 0.1670247240522962,
+            "cosine": 0.9859528786362289
+          },
+          "common_stereo_preview": {
+            "samples_compared": 222561,
+            "rmse": 0.00038864950345527966,
+            "relative_l2": 0.035940940559030896,
+            "cosine": 0.9993691087221135
+          },
+          "python_js_max_abs": 1.62231339473351e-14,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.0107403206451608
+        },
+        {
+          "profile": 1,
+          "file_bytes": 561429,
+          "actual_kbps": 322.88998641275043,
+          "stream_sha256": "d95c8db294615bec85f8d34396f5acf5583f572bc3326c55be7bd788559af037",
+          "native_rate": 20000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 278202,
+            "rmse": 0.020623418379834314,
+            "relative_l2": 0.5487322766082452,
+            "cosine": 0.9946028886824435
+          },
+          "common_stereo_raw": {
+            "samples_compared": 222561,
+            "rmse": 0.020618147263269188,
+            "relative_l2": 0.5486344877628896,
+            "cosine": 0.9946745879806679
+          },
+          "common_stereo_preview": {
+            "samples_compared": 222561,
+            "rmse": 0.0009280317847706263,
+            "relative_l2": 0.08582111881475829,
+            "cosine": 0.9964235877881782
+          },
+          "python_js_max_abs": 6.054184931159057e-15,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.010605241448752193
+        },
+        {
+          "profile": 2,
+          "file_bytes": 2474757,
+          "actual_kbps": 1423.289660501374,
+          "stream_sha256": "ed2633c22a559357c41f5057b9f93a93f9ad6ac74cd78547647a8e6365e20341",
+          "native_rate": 44100,
+          "native_channels": 2,
+          "native_raw": {
+            "samples_compared": 613434,
+            "rmse": 0.027074172886517624,
+            "relative_l2": 0.7203496285529416,
+            "cosine": 0.8538384557022444
+          },
+          "common_stereo_raw": {
+            "samples_compared": 222561,
+            "rmse": 0.027070853153779266,
+            "relative_l2": 0.7203364814348108,
+            "cosine": 0.8536525833652638
+          },
+          "common_stereo_preview": {
+            "samples_compared": 222561,
+            "rmse": 0.007534457296101354,
+            "relative_l2": 0.6967601384183796,
+            "cosine": 0.8670402492835354
+          },
+          "python_js_max_abs": 2.2447321779139884e-15,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.014631970811065273
+        }
+      ]
+    },
+    {
+      "name": "strings-brahms",
+      "source_sha256": "4a3e234520b73f0a76f8e0a51799783afdcfb30df0662471ad9a0dfa05032882",
+      "source_rate": 44100,
+      "source_channels": 2,
+      "source_samples": 705600,
+      "source_duration_s": 16.0,
+      "profiles": [
+        {
+          "profile": 0,
+          "file_bytes": 258537,
+          "actual_kbps": 129.2685,
+          "stream_sha256": "ba4652bb0d9a3f727c99d57c4ea24570f309704907dec6ce5a58d69cacba744a",
+          "native_rate": 8000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 128000,
+            "rmse": 7.016367996866866e-06,
+            "relative_l2": 8.350056428048705e-05,
+            "cosine": 0.9999999965139246
+          },
+          "common_stereo_raw": {
+            "samples_compared": 705600,
+            "rmse": 0.038264470029243935,
+            "relative_l2": 0.41436478319436887,
+            "cosine": 0.9101109555427555
+          },
+          "common_stereo_preview": {
+            "samples_compared": 705600,
+            "rmse": 0.00759736826231887,
+            "relative_l2": 0.425860582236054,
+            "cosine": 0.9126449368490747
+          },
+          "python_js_max_abs": 2.2919166564605575e-14,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.018399635216585657
+        },
+        {
+          "profile": 1,
+          "file_bytes": 645537,
+          "actual_kbps": 322.7685,
+          "stream_sha256": "e36ced1759eda0c8e0080580e72fdb5ff843102f918cc22fdb1ea673726b59b5",
+          "native_rate": 20000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 320000,
+            "rmse": 0.04632855273077288,
+            "relative_l2": 0.5485555743635945,
+            "cosine": 0.9944358441092007
+          },
+          "common_stereo_raw": {
+            "samples_compared": 705600,
+            "rmse": 0.059521456679929766,
+            "relative_l2": 0.6445560456931132,
+            "cosine": 0.9089792779163953
+          },
+          "common_stereo_preview": {
+            "samples_compared": 705600,
+            "rmse": 0.007669898589430919,
+            "relative_l2": 0.4299261752502695,
+            "cosine": 0.9092951376804911
+          },
+          "python_js_max_abs": 6.42715047849407e-15,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.018137159443883635
+        },
+        {
+          "profile": 2,
+          "file_bytes": 2846277,
+          "actual_kbps": 1423.1385,
+          "stream_sha256": "a5420ff34ea6427d6b130f39b4f8893bfcb10fa4c0f77d484ba786b89f484785",
+          "native_rate": 44100,
+          "native_channels": 2,
+          "native_raw": {
+            "samples_compared": 705600,
+            "rmse": 0.06771164314355232,
+            "relative_l2": 0.7332473260303751,
+            "cosine": 0.8330512638992645
+          },
+          "common_stereo_raw": {
+            "samples_compared": 705600,
+            "rmse": 0.06771164314355232,
+            "relative_l2": 0.7332473260303751,
+            "cosine": 0.8330512638992645
+          },
+          "common_stereo_preview": {
+            "samples_compared": 705600,
+            "rmse": 0.00959413902919551,
+            "relative_l2": 0.5377869667436347,
+            "cosine": 0.8436814727821408
+          },
+          "python_js_max_abs": 2.0469737016526324e-15,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.015619184572930694
+        }
+      ]
+    },
+    {
+      "name": "jazz-vibeace",
+      "source_sha256": "49e69e7a335a8b6b6ab0be7784ff83f670cafae0221e2ff247a9622fac288a8f",
+      "source_rate": 44100,
+      "source_channels": 2,
+      "source_samples": 705600,
+      "source_duration_s": 16.0,
+      "profiles": [
+        {
+          "profile": 0,
+          "file_bytes": 258537,
+          "actual_kbps": 129.2685,
+          "stream_sha256": "7baa662cef015e5c7fef4b9879968fe8402eb87b338a2a0ebc5e95046a0be842",
+          "native_rate": 8000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 128000,
+            "rmse": 9.110491479598656e-06,
+            "relative_l2": 0.0001022005713223163,
+            "cosine": 0.999999994777575
+          },
+          "common_stereo_raw": {
+            "samples_compared": 705600,
+            "rmse": 0.03968804422719439,
+            "relative_l2": 0.40685163947057634,
+            "cosine": 0.9134944938712252
+          },
+          "common_stereo_preview": {
+            "samples_compared": 705600,
+            "rmse": 0.007071486846707868,
+            "relative_l2": 0.42357695525712113,
+            "cosine": 0.9140873737663198
+          },
+          "python_js_max_abs": 1.429412144204889e-14,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.017296620977920136
+        },
+        {
+          "profile": 1,
+          "file_bytes": 645537,
+          "actual_kbps": 322.7685,
+          "stream_sha256": "7b55617f1ae1141e49a6884a42b9562030789101d8afb4b55cffa1aeaf53b79f",
+          "native_rate": 20000,
+          "native_channels": 1,
+          "native_raw": {
+            "samples_compared": 320000,
+            "rmse": 0.04910117676804809,
+            "relative_l2": 0.5506008753328117,
+            "cosine": 0.998845891917167
+          },
+          "common_stereo_raw": {
+            "samples_compared": 705600,
+            "rmse": 0.0630434723900082,
+            "relative_l2": 0.6462737229620856,
+            "cosine": 0.9130316658420184
+          },
+          "common_stereo_preview": {
+            "samples_compared": 705600,
+            "rmse": 0.007097581079612097,
+            "relative_l2": 0.4251399809634466,
+            "cosine": 0.9133883182136013
+          },
+          "python_js_max_abs": 4.6629367034256575e-15,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.017292591736466044
+        },
+        {
+          "profile": 2,
+          "file_bytes": 2846277,
+          "actual_kbps": 1423.1385,
+          "stream_sha256": "c06f44c6a09589621e6778845b23a30e6609454c279cbd6b5274ecb403b1a3be",
+          "native_rate": 44100,
+          "native_channels": 2,
+          "native_raw": {
+            "samples_compared": 705600,
+            "rmse": 0.06741815944229278,
+            "relative_l2": 0.6911196868801854,
+            "cosine": 0.9149723794259498
+          },
+          "common_stereo_raw": {
+            "samples_compared": 705600,
+            "rmse": 0.06741815944229278,
+            "relative_l2": 0.6911196868801854,
+            "cosine": 0.9149723794259498
+          },
+          "common_stereo_preview": {
+            "samples_compared": 705600,
+            "rmse": 0.00670483843563857,
+            "relative_l2": 0.40161498021889047,
+            "cosine": 0.9159446093949997
+          },
+          "python_js_max_abs": 7.202571872255703e-15,
+          "preview_peak": 0.12588885158848842,
+          "preview_rms": 0.01502791205846665
+        }
+      ]
+    }
+  ]
+}

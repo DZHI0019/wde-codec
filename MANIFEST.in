@@ -1,0 +1,11 @@
+include README.md CHANGELOG.md CONTRIBUTING.md SECURITY.md LICENSE_PENDING.md START_PLAYER.bat
+include pyproject.toml MANIFEST.in edgeone.json
+recursive-include docs *.md *.png
+recursive-include tests *.py *.cjs
+recursive-include examples *.py *.wdε
+recursive-include tools *.py *.mjs
+recursive-include evidence *.txt *.json *.md
+recursive-include .github/workflows *.yml
+recursive-include design-system *.md *.json *.css
+recursive-include src/wde/player/fonts *.ttf *.txt
+recursive-include design-system *.txt

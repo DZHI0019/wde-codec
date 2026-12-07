@@ -1,0 +1,6 @@
+build/
+measurements/
+*.mp3
+*.opus
+*.wav
+__pycache__/

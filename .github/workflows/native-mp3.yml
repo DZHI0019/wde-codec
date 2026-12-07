@@ -1,0 +1,24 @@
+name: Native standard MP3 research
+"on": [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y build-essential patch ffmpeg
+      - if: runner.os == 'macOS'
+        run: brew install ffmpeg
+      - run: python -m pip install numpy scipy
+      - run: sh research/standard_mp3/build_lame.sh
+      - working-directory: research/standard_mp3
+        run: python -m unittest -v test_helpers test_standard

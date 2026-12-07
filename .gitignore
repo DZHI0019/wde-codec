@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.coverage
+.pytest_cache/
+*.log
+*.tmp
+*.wav
+*.wdε
+*.wde
+*.mp3
+*.ogg
+!examples/*.wdε
+
+.browser-cache/
+
+.ruff_cache/
+
+# Private handoff; never stage internal delivery instructions.
+CODEX-HANDOFF.md
+research/standard_mp3/measurements/

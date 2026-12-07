@@ -1,0 +1,41 @@
+{
+  "engine": "chromium",
+  "version": "158.0.8127.0",
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+  "audio_backend": "installed wheel; headless Chromium",
+  "status": "PASS",
+  "cases": [
+    {
+      "case": "packaged-desktop",
+      "seconds": 0.966,
+      "page_errors": 0,
+      "external_requests": 0,
+      "digital_graph": {
+        "peak": 0.00836191140115261,
+        "rms": 0.002214777824729949,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.06088840588927269,
+        "input_rms": 0.01481274821469392
+      },
+      "live_playback": true,
+      "device_error_verified": false
+    },
+    {
+      "case": "standalone-mobile",
+      "seconds": 0.89,
+      "page_errors": 0,
+      "external_requests": 0,
+      "digital_graph": {
+        "peak": 0.00836191140115261,
+        "rms": 0.002214777824729949,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.06088840588927269,
+        "input_rms": 0.01481274821469392
+      },
+      "live_playback": true,
+      "device_error_verified": false
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "engine": "webkit",
+  "version": "26.5",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Safari/605.1.15",
+  "audio_backend": "official Linux WPE headless",
+  "status": "PASS",
+  "cases": [
+    {
+      "case": "packaged-desktop",
+      "seconds": 16.555,
+      "page_errors": 0,
+      "external_requests": 0,
+      "digital_graph": {
+        "peak": 0.00836191140115261,
+        "rms": 0.002214777824729949,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.06088840588927269,
+        "input_rms": 0.01481274821469392
+      },
+      "live_playback": true,
+      "device_error_verified": false,
+      "vocal_load_seconds": 1.223,
+      "vocal_graph": {
+        "peak": 0.011752951890230179,
+        "rms": 0.0023864733144682107,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.1258925348520279,
+        "input_rms": 0.014619491165786341
+      },
+      "reference_graph": {
+        "peak": 0.010730179026722908,
+        "rms": 0.0023695854820787684,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.1258925348520279,
+        "input_rms": 0.01484894197227842
+      },
+      "long_load_seconds": 9.92,
+      "long_graph": {
+        "peak": 0.00866395328193903,
+        "rms": 0.0021898295754624346,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.06067788973450661,
+        "input_rms": 0.012922857953783288
+      }
+    },
+    {
+      "case": "standalone-mobile",
+      "seconds": 1.532,
+      "page_errors": 0,
+      "external_requests": 0,
+      "digital_graph": {
+        "peak": 0.00836191140115261,
+        "rms": 0.002214777824729949,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.06088840588927269,
+        "input_rms": 0.01481274821469392
+      },
+      "live_playback": true,
+      "device_error_verified": false
+    }
+  ]
+}

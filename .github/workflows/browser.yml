@@ -1,0 +1,51 @@
+name: Offline browser acceptance
+"on": [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  engine:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            engine: chromium
+          - os: ubuntu-latest
+            engine: firefox
+          - os: ubuntu-latest
+            engine: webkit
+          - os: windows-latest
+            engine: chromium
+          - os: windows-latest
+            engine: firefox
+          - os: macos-latest
+            engine: chromium
+          - os: macos-latest
+            engine: webkit
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install . playwright
+      - if: runner.os == 'Linux'
+        run: python -m playwright install --with-deps ${{ matrix.engine }}
+      - if: runner.os != 'Linux'
+        run: python -m playwright install ${{ matrix.engine }}
+      - if: runner.os == 'Linux' && matrix.engine == 'firefox'
+        # A real browser needs a clocked output device in headless Linux.
+        # This job creates a software-only sink; it never plays through speakers.
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pulseaudio
+          pulseaudio --start --exit-idle-time=-1
+          pactl load-module module-null-sink sink_name=wde_ci
+          pactl set-default-sink wde_ci
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python tests/smoke_browser.py --engine ${{ matrix.engine }}
+      - run: python tests/smoke_web.py --engine ${{ matrix.engine }}
+      - if: runner.os == 'Linux' && matrix.engine == 'chromium'
+        run: python tests/ui_visual.py

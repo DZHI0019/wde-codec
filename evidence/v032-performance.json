@@ -1,0 +1,213 @@
+{
+  "baseline_python_031": {
+    "version": "0.3.1rc1",
+    "profile": 2,
+    "samples": 1058400,
+    "duration_s": 24.0,
+    "bytes": 4268373,
+    "sha256": "61b7565b190e8bbc1d25e3ecfc4e7de62e384cb5f6034d8a7fcc5c467dc0732d",
+    "preview_sha256": "164c99809b49a366a3d221dfdc7e1d3f5c39f88f66ce5472f703a018d1ca8cba",
+    "encode_s": 6.590043,
+    "verify_s": 5.889619,
+    "raw_decode_s": 5.906005,
+    "safe_preview_s": 0.060731,
+    "process_peak_rss_mib": 147.13,
+    "preview_peak": 0.125888854265213,
+    "raw_shape": [
+      1058400,
+      2
+    ]
+  },
+  "new_python_same_measurement_032": {
+    "version": "0.3.2rc1",
+    "profile": 2,
+    "samples": 1058400,
+    "duration_s": 24.0,
+    "bytes": 4268373,
+    "sha256": "61b7565b190e8bbc1d25e3ecfc4e7de62e384cb5f6034d8a7fcc5c467dc0732d",
+    "preview_sha256": "164c99809b49a366a3d221dfdc7e1d3f5c39f88f66ce5472f703a018d1ca8cba",
+    "encode_s": 0.855143,
+    "verify_s": 0.369187,
+    "raw_decode_s": 0.440995,
+    "safe_preview_s": 0.056704,
+    "process_peak_rss_mib": 139.59,
+    "preview_peak": 0.125888854265213,
+    "raw_shape": [
+      1058400,
+      2
+    ]
+  },
+  "final_vocal_profiles": [
+    {
+      "version": "0.3.2rc1",
+      "profile": 0,
+      "samples": 192000,
+      "duration_s": 24.0,
+      "file_bytes": 387537,
+      "actual_kbps": 129.179,
+      "source_sha256": "11041ce3524760ae18b790a29780dc0d08e9079ca085ee7eb283c6074cfc33eb",
+      "sha256": "957e4bde7749d4381ed52fdeb4fb9b10103279a41dd20915fe9747903c622035",
+      "preview_pcm_sha256": "3042b8effff88aacad7473e38269bbc9a6a3e0ea2ae6861ad222196f9e2b8939",
+      "encode_s": 0.076511,
+      "verify_s": 0.011347,
+      "raw_decode_s": 0.022297,
+      "safe_preview_s": 0.004605,
+      "process_peak_rss_mib": 110.63,
+      "preview_peak": 0.12588885158848842,
+      "preview_rms": 0.01776146947222723,
+      "raw_shape": [
+        192000,
+        1
+      ]
+    },
+    {
+      "version": "0.3.2rc1",
+      "profile": 1,
+      "samples": 480000,
+      "duration_s": 24.0,
+      "file_bytes": 968037,
+      "actual_kbps": 322.679,
+      "source_sha256": "11041ce3524760ae18b790a29780dc0d08e9079ca085ee7eb283c6074cfc33eb",
+      "sha256": "ff3072290ff0d2a9e45cb8c565bd1c5a8989da079261bc338bcca78883415a50",
+      "preview_pcm_sha256": "0ecc5034193dfea4ea3daa862699a160095d39b0ad8adb86d8b7e7543812fe24",
+      "encode_s": 0.233677,
+      "verify_s": 0.0783,
+      "raw_decode_s": 0.118852,
+      "safe_preview_s": 0.009478,
+      "process_peak_rss_mib": 114.07,
+      "preview_peak": 0.12588885158848842,
+      "preview_rms": 0.01765915421123969,
+      "raw_shape": [
+        480000,
+        1
+      ]
+    },
+    {
+      "version": "0.3.2rc1",
+      "profile": 2,
+      "samples": 1058400,
+      "duration_s": 24.0,
+      "file_bytes": 4268373,
+      "actual_kbps": 1422.791,
+      "source_sha256": "11041ce3524760ae18b790a29780dc0d08e9079ca085ee7eb283c6074cfc33eb",
+      "sha256": "61b7565b190e8bbc1d25e3ecfc4e7de62e384cb5f6034d8a7fcc5c467dc0732d",
+      "preview_pcm_sha256": "164c99809b49a366a3d221dfdc7e1d3f5c39f88f66ce5472f703a018d1ca8cba",
+      "encode_s": 0.846809,
+      "verify_s": 0.352219,
+      "raw_decode_s": 0.446907,
+      "safe_preview_s": 0.049359,
+      "process_peak_rss_mib": 127.75,
+      "preview_peak": 0.12588885158848842,
+      "preview_rms": 0.01458561192788812,
+      "raw_shape": [
+        1058400,
+        2
+      ]
+    }
+  ],
+  "baseline_node_031": {
+    "duration_s": 24,
+    "profile": 2,
+    "seconds": 1.0608941889999999,
+    "peak": 0.1624502314204299,
+    "rss_mib": 75.4375,
+    "arrayBuffers_mib": 29.239269256591797
+  },
+  "new_node_032": {
+    "duration_s": 24,
+    "profile": 2,
+    "seconds": 0.20948591000000003,
+    "peak": 0.16245023142043014,
+    "rss_mib": 64.6640625,
+    "arrayBuffers_mib": 20.389659881591797
+  },
+  "final_max_duration": [
+    {
+      "version": "0.3.2rc1",
+      "profile": 0,
+      "samples": 2400000,
+      "duration_s": 300.0,
+      "file_bytes": 4838037,
+      "actual_kbps": 129.01432,
+      "source_sha256": "aafccb94773ea03cb7f4a1e47bcf2e208a3c68ff48e00d8427b4c993aa5ce6ec",
+      "sha256": "f2d687b5a3bdae2dda90b5635c27d805afa64ef14a731cbc3eae598bfb5fcb5a",
+      "preview_pcm_sha256": "08c5a40ef2c23b448047ec1e56e9af1254faf0b4441bd552a9afacc4c8a92cae",
+      "encode_s": 1.171666,
+      "verify_s": 0.138148,
+      "raw_decode_s": 0.26519,
+      "safe_preview_s": 0.04377,
+      "process_peak_rss_mib": 425.86,
+      "preview_peak": 0.09170812097537157,
+      "preview_rms": 0.026651873491409874,
+      "raw_shape": [
+        2400000,
+        1
+      ]
+    },
+    {
+      "version": "0.3.2rc1",
+      "profile": 1,
+      "samples": 6000000,
+      "duration_s": 300.0,
+      "file_bytes": 12094545,
+      "actual_kbps": 322.5212,
+      "source_sha256": "aafccb94773ea03cb7f4a1e47bcf2e208a3c68ff48e00d8427b4c993aa5ce6ec",
+      "sha256": "b19a7ea188e46c3d0c671b4383de08d40d98a2796e642642ae9b8e4b4ade3919",
+      "preview_pcm_sha256": "5c6c13430804c147d100d85c7e373a395d4bc393616612d6e207e206603b9288",
+      "encode_s": 3.278177,
+      "verify_s": 1.091409,
+      "raw_decode_s": 1.41821,
+      "safe_preview_s": 0.141095,
+      "process_peak_rss_mib": 480.78,
+      "preview_peak": 0.041932432020020144,
+      "preview_rms": 0.011969624715013293,
+      "raw_shape": [
+        6000000,
+        1
+      ]
+    },
+    {
+      "version": "0.3.2rc1",
+      "profile": 2,
+      "samples": 13230000,
+      "duration_s": 300.0,
+      "file_bytes": 53334813,
+      "actual_kbps": 1422.2616799999998,
+      "source_sha256": "aafccb94773ea03cb7f4a1e47bcf2e208a3c68ff48e00d8427b4c993aa5ce6ec",
+      "sha256": "7f203660c3849960fa69cf1e8fde9eb1c9590003168721470a4052d652910538",
+      "preview_pcm_sha256": "c1787473440e14aba478f0953ac60da0a275ffe5e136a2e64dbd490d36ae0be8",
+      "encode_s": 10.963365,
+      "verify_s": 4.543108,
+      "raw_decode_s": 5.599091,
+      "safe_preview_s": 0.601415,
+      "process_peak_rss_mib": 545.54,
+      "preview_peak": 0.06070131534775842,
+      "preview_rms": 0.012923408928806663,
+      "raw_shape": [
+        13230000,
+        2
+      ]
+    }
+  ],
+  "max_duration_node_raw": {
+    "profile": 2,
+    "duration_s": 300,
+    "mode": "raw-f64",
+    "seconds": 2.743181483,
+    "peak": 0.01516533831391497,
+    "rms": 0.0032308575011726027,
+    "process_rss_mib": 298.7890625,
+    "arrayBuffers_mib": 252.9069061279297
+  },
+  "max_duration_node_preview": {
+    "profile": 2,
+    "duration_s": 300,
+    "mode": "preview-f32",
+    "seconds": 2.61638365,
+    "peak": 0.06067788973450661,
+    "rms": 0.012922857953783288,
+    "process_rss_mib": 198.74609375,
+    "arrayBuffers_mib": 151.9700164794922
+  },
+  "note": "Same Linux host with OPENBLAS_NUM_THREADS=1; standalone runs, not benchmark guarantees. 300-second peak RSS is process cumulative; Node RSS sampled after decode."
+}

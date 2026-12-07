@@ -1,0 +1,11 @@
+{
+  "wde": "0.4.0rc1",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "node": "v24.22.3",
+  "installed_assets": true,
+  "tests_passed": 26,
+  "status": "PASS"
+}

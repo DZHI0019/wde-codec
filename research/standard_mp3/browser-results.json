@@ -1,0 +1,41 @@
+{
+  "browser": "158.0.8127.0",
+  "cases": [
+    {
+      "file": "source-excerpt-cap-128.mp3",
+      "duration": 24,
+      "currentTime": 0.213508,
+      "paused": false,
+      "readyState": 4
+    },
+    {
+      "file": "source-excerpt-cap-192.mp3",
+      "duration": 24,
+      "currentTime": 0.210733,
+      "paused": false,
+      "readyState": 4
+    },
+    {
+      "file": "source-excerpt-cap-320.mp3",
+      "duration": 24,
+      "currentTime": 0.212818,
+      "paused": false,
+      "readyState": 4
+    },
+    {
+      "file": "source-excerpt-edited.mp3",
+      "duration": 24,
+      "currentTime": 0.211822,
+      "paused": false,
+      "readyState": 4
+    },
+    {
+      "file": "source-excerpt-opus-128.opus",
+      "duration": null,
+      "currentTime": 0.210811,
+      "paused": false,
+      "readyState": 4
+    }
+  ],
+  "status": "PASS"
+}

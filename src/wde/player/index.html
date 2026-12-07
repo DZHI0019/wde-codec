@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>wdε Player &amp; Encoder · 0.4.0 RC1</title>
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#workspace">跳转到工作台</a>
+    <main id="workspace" class="workspace" tabindex="-1" data-ready="false">
+      <header class="app-header">
+        <div class="brand-group">
+          <div class="brand" aria-label="wdε"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 220" aria-hidden="true" focusable="false">
+<g fill="none" stroke="#F2F3E8" stroke-width="28" stroke-linejoin="round" stroke-linecap="square">
+<path d="M38 63 L79 162 L124 91 L169 162 L209 63"/>
+<path d="M346 38 V163 M346 116 C346 85 322 65 292 65 C258 65 238 90 238 119 C238 148 259 170 292 170 C320 170 346 148 346 119"/>
+<path d="M498 75 C487 66 473 63 455 63 C426 63 399 77 399 99 C399 118 418 127 445 127 H476 M445 127 C416 127 396 137 396 156 C396 175 424 184 455 184 C477 184 492 179 505 169"/>
+</g><path d="M485 127h30" stroke="#E4573F" stroke-width="12" stroke-linecap="round"/>
+<path d="M38 198H505" stroke="#F2F3E8" stroke-width="2" opacity=".25"/>
+</svg><span>REVERSE FIDELITY / WDE2</span></div>
+          <div>
+            <div class="eyebrow">SIGNAL LABORATORY / 001</div>
+            <h1>反向保真<span class="headline-dot">.</span></h1>
+            <p class="header-sub">HIGH BITRATE / LOW FIDELITY</p>
+          </div>
+        </div>
+        <div class="offline-badge">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
+            <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/>
+          </svg>
+          <span>本地处理 · 不上传</span>
+        </div>
+      </header>
+
+      <div class="workspace-grid">
+        <section class="panel metadata-panel" aria-labelledby="metadataTitle">
+          <div class="section-heading metadata-heading"><div><span class="eyebrow">SIGNAL / 01</span><h2 id="metadataTitle">信号观测台</h2></div><span class="caption">● FILE BITSTREAM</span></div><div class="console-body">
+          <dl class="stats">
+            <div class="stat-main"><dt>实际码率 / ACTUAL</dt><dd id="bitrate">—</dd></div>
+            <div><dt>等级 / PROFILE</dt><dd id="profile">—</dd></div>
+            <div><dt>采样率</dt><dd id="rate">—</dd></div>
+            <div><dt>声道</dt><dd id="channels">—</dd></div>
+            <div><dt>时长</dt><dd id="duration">—</dd></div>
+            <div><dt>文件大小</dt><dd id="size">—</dd></div>
+          </dl>          <figure class="wave-card" aria-labelledby="waveCaption">
+            <figcaption id="waveCaption"><span>数字波形概览</span><span class="caption">相对幅度</span></figcaption>
+            <div class="wave-view">
+              <svg id="waveform" role="img" aria-label="当前试听源的相对预览幅度包络，仅供浏览" viewBox="0 0 640 112" preserveAspectRatio="none" hidden>
+                <g id="waveBars"></g>
+              </svg>
+              <div id="waveEmpty" class="wave-empty">载入音频后显示波形</div>
+            </div>
+          </figure>
+          </div>
+        </section>
+        <section class="panel import-panel" aria-labelledby="importTitle">
+          <div class="section-heading">
+            <div><span class="eyebrow">02 / INPUT</span><h2 id="importTitle">音频转换</h2></div>
+            <span class="tag">WDE2</span>
+          </div>
+          <p class="help">选择 WAV 即可编码，也可直接打开 <code>.wdε</code> 文件解码、试听和导出。</p>
+
+          <div class="file-card encode-card">
+            <div class="file-caption"><span class="marker reference" aria-hidden="true"></span><h3>原音 WAV</h3><span class="caption">编码 / A/B</span></div>
+            <div class="file-actions">
+              <label class="picker primary" for="ref">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
+                  <path d="M9 18V5l11-2v13M9 18a3 3 0 1 1-3-3h3m11 1a3 3 0 1 1-3-3h3"/>
+                </svg>
+                打开 WAV
+                <input id="ref" type="file" accept="audio/wav,.wav" aria-describedby="refStatus" />
+              </label>
+              <button id="clearRef" type="button" class="secondary clear" disabled aria-label="取消或清空参考 WAV">清空</button>
+            </div>
+            <div id="refStatus" class="file-status" role="status" aria-live="polite" aria-atomic="true">选择 PCM / Float32 WAV（≤64 MiB、≤300秒）</div>
+            <div class="progress-slot"><progress id="refProgress" aria-label="参考 WAV 读取进度" max="1" value="0" hidden></progress></div>
+            <div class="file-actions demo-actions"><button id="demo" type="button" class="secondary">试用示例</button></div>
+            <div class="encode-settings">
+              <label class="field-label" for="profileChoice">编码档位</label>
+              <select id="profileChoice" aria-describedby="profileDetails">
+                <option value="0">0 · 128 kb/s</option>
+                <option value="1">1 · 320 kb/s</option>
+                <option value="2" selected>2 · 1,411.2 kb/s</option>
+              </select>
+              <p class="help profile-details" id="profileDetails">44.1 kHz · 双声道 · 名义码率</p>
+              <div class="buttons encode-actions">
+                <button id="encode" class="primary" type="button" disabled aria-describedby="encodeStatus">编码为 wdε</button>
+                <button id="encodeCancel" class="secondary" type="button" disabled>取消</button>
+              </div>
+              <div class="file-status" id="encodeStatus" role="status" aria-live="polite">等待原音 WAV</div>
+              <div class="progress-slot"><progress id="encodeProgress" aria-label="编码进度" max="1" value="0" hidden></progress></div>
+              <div class="buttons result-actions">
+              <button id="downloadWde" class="secondary download" type="button" disabled>
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+                下载 wdε
+              </button>
+              <button id="reviewResult" class="secondary download" type="button" disabled>试听结果</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="file-card">
+            <div class="file-caption"><span class="marker" aria-hidden="true"></span><h3>wdε 文件</h3><span class="caption">直接解码</span></div>
+            <div class="file-actions">
+              <label class="picker outline" for="file">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M12 12v6m-3-3 3-3 3 3"/>
+                </svg>
+                打开 wdε 文件
+                <input id="file" type="file" accept=".wdε,.wde,application/octet-stream" aria-describedby="status" />
+              </label>
+              <button id="clearCodec" type="button" class="secondary clear" disabled aria-label="取消或清空 wdε">清空</button>
+            </div>
+            <div id="status" class="file-status" role="status" aria-live="polite" aria-atomic="true">等待音频文件</div>
+            <div class="progress-slot"><progress id="progress" aria-label="wdε 解码进度" max="1" value="0" hidden></progress></div>
+          </div>
+
+        </section>
+
+        <section class="panel transport-panel" aria-labelledby="transportTitle">
+          <div class="section-heading">
+            <div><span class="eyebrow">03 / TRANSPORT</span><h2 id="transportTitle">试听控制</h2></div>
+            <span class="tag">A / B</span>
+          </div>
+          <label class="field-label" for="source">试听来源</label>
+          <select id="source" disabled>
+            <option value="codec">wdε 解码</option>
+            <option value="ref" disabled>原音参考</option>
+          </select>
+
+
+
+          <div class="range-heading">
+            <label for="seek">播放进度</label>
+            <output id="clock" aria-live="off">00:00.0 / 00:00.0</output>
+          </div>
+          <input id="seek" class="range" type="range" min="0" max="1" step="0.01" value="0" disabled />
+          <div class="buttons">
+            <button id="play" class="primary" type="button" disabled>播放</button>
+            <button id="stop" class="secondary" type="button" disabled>停止</button>
+          </div>
+          <div id="playStatus" class="play-status" role="status" aria-live="polite" aria-atomic="true"></div>
+
+          <div class="volume-card">
+            <div class="range-heading"><label for="volume">数字音量</label><output id="volumeLabel" aria-live="off">15%</output></div>
+            <input id="volume" class="range" type="range" min="0" max="1" step="0.01" value="0.15" aria-describedby="safeVolume" />
+            <p id="safeVolume" class="help">默认 15%，请从较低的设备音量开始。</p>
+          </div>
+          <div class="export-card">
+            <div class="section-heading"><h2>导出音频</h2><span class="caption">PCM16 WAV</span></div>
+            <p class="help">将当前 wdε 解码后的试听音频保存为 WAV。</p>
+            <button id="downloadWav" class="secondary download" type="button" disabled>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+              下载试听 WAV
+            </button>
+            <div id="exportStatus" class="file-status" role="status" aria-live="polite" aria-atomic="true"></div>
+            <div class="progress-slot"><progress id="exportProgress" aria-label="WAV 导出进度" max="1" value="0" hidden></progress></div>
+          </div>
+        </section>
+
+      </div>
+      <footer><span>wdε · 0.4.0 RC1</span><span>WDE2 · WAV ↔ wdε</span></footer>
+    </main>
+    <script src="decoder.js"></script>
+    <script src="encoder.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.wdε binary
+*.wde binary
+*.wav binary
+
+*.sh text eol=lf
+*.patch text eol=lf
+*.cjs text eol=lf
+*.mjs text eol=lf
+*.yml text eol=lf
+*.tar.gz binary
+*.bat text eol=crlf
+# Preserve upstream legal text and unified-diff context exactly.
+*.patch -whitespace
+*-OFL.txt -whitespace
+research/standard_mp3/vendor/LAME-COPYING -whitespace

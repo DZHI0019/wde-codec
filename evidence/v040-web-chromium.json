@@ -1,0 +1,79 @@
+{
+  "engine": "chromium",
+  "browser_version": "158.0.8127.0",
+  "status": "PASS",
+  "cases": [
+    {
+      "case": "desktop",
+      "demo_seconds": 0.527,
+      "profiles": [
+        2,
+        0,
+        1
+      ],
+      "live_playback": true,
+      "digital_graph": {
+        "peak": 0.008363546803593636,
+        "rms": 0.0022148425864426083,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.060892146080732346,
+        "input_rms": 0.014813167255672045
+      },
+      "page_errors": 0,
+      "csp_errors": 0,
+      "external_requests": 0,
+      "http_get_requests": 9
+    },
+    {
+      "case": "300-seconds",
+      "input_bytes": 52920044,
+      "wde_bytes": 53334813,
+      "wav_bytes": 52920044,
+      "load_seconds": 3.456,
+      "encode_and_prepare_seconds": 29.786,
+      "download_preview_seconds": 2.176,
+      "page_errors": 0
+    },
+    {
+      "case": "mobile",
+      "demo_seconds": 0.534,
+      "profiles": [
+        2
+      ],
+      "live_playback": true,
+      "digital_graph": {
+        "peak": 0.008363546803593636,
+        "rms": 0.0022148425864426083,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.060892146080732346,
+        "input_rms": 0.014813167255672045
+      },
+      "page_errors": 0,
+      "csp_errors": 0,
+      "external_requests": 0,
+      "http_get_requests": 9
+    },
+    {
+      "case": "standalone",
+      "demo_seconds": 0.498,
+      "profiles": [
+        2
+      ],
+      "live_playback": true,
+      "digital_graph": {
+        "peak": 0.008363546803593636,
+        "rms": 0.0022148425864426083,
+        "frames": 33075,
+        "rate": 44100,
+        "input_peak": 0.060892146080732346,
+        "input_rms": 0.014813167255672045
+      },
+      "page_errors": 0,
+      "csp_errors": 0,
+      "external_requests": 0,
+      "http_get_requests": 0
+    }
+  ]
+}

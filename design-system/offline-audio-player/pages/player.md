@@ -1,0 +1,11 @@
+# Offline audio player — application-specific use of generated Master
+
+Generated Master and semantic tokens are authoritative. The closest verified catalog product is music streaming; this is a **local media utility**, not a streaming service or marketing landing page. Apply the generated OLED dark style, exact audio palette, Righteous/Poppins typography, compact feature hierarchy, 4/8 spacing scale, 8px controls and 12px cards. Use one clear primary action at each workflow stage; preserve original file import, format facts, reference, transport and volume behavior.
+
+Application adaptation: no landing CTA repetition, social proof, album art, account features, external fonts/CDN, or network services. The source/metadata and transport group are the two visible task areas. The waveform depicts sampled actual prepared audio, not a decorative or fabricated sound record. It is a relative preview envelope only, with a real empty state and accessible text. Use native controls, visible labels and keyboard-compatible seek; separate cancel/clear from playback. The dark-only mode follows the generated recommendation. Chinese glyphs use local system fallback.
+
+Accessibility takes priority over low-contrast decorative border tokens: interactive control boundaries use the existing generated muted-foreground token; focus uses the generated ring token. Font files are the original OFL-licensed Righteous/Poppins distributions, locally bundled and embedded in the standalone HTML. No new brand palette is independently selected.
+
+## 0.4 web workbench adaptation
+
+Reuse the Master palette and bundled types exactly; no new styling direction. The original WAV card doubles as the source for conversion plus A/B audition. Add an explicit encoding profile select, dedicated start/cancel progress, an original demo, output download, and the separate existing WDE load. The audible transport and WAV export remain in the right-hand panel. Use the skill's verified **Progress Indicators** and html-tailwind **Loading states / Button sizing** guidance: native progress, disabled duplicate starts, labelled controls, 44px minimum touch targets, semantic status and no unrequested autoplay. A practical volume default replaces the previous standalone disclaimer block. Use the inherited color roles, 8px controls and 12px panels.

@@ -1,0 +1,122 @@
+[
+  {
+    "file": "jazz-vibeace-opus-128.opus",
+    "packets": 801,
+    "celt_only": 801,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "jazz-vibeace-opus-192.opus",
+    "packets": 801,
+    "celt_only": 801,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "jazz-vibeace-opus-320.opus",
+    "packets": 801,
+    "celt_only": 801,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "narration-garth-opus-128.opus",
+    "packets": 743,
+    "celt_only": 743,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "narration-garth-opus-192.opus",
+    "packets": 743,
+    "celt_only": 743,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "narration-garth-opus-320.opus",
+    "packets": 743,
+    "celt_only": 743,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "narration-heather-opus-128.opus",
+    "packets": 696,
+    "celt_only": 696,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "narration-heather-opus-192.opus",
+    "packets": 696,
+    "celt_only": 696,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "narration-heather-opus-320.opus",
+    "packets": 696,
+    "celt_only": 696,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "source-excerpt-opus-128.opus",
+    "packets": 1201,
+    "celt_only": 1201,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "source-excerpt-opus-192.opus",
+    "packets": 1201,
+    "celt_only": 1201,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "source-excerpt-opus-320.opus",
+    "packets": 1201,
+    "celt_only": 1201,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "strings-brahms-opus-128.opus",
+    "packets": 801,
+    "celt_only": 801,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "strings-brahms-opus-192.opus",
+    "packets": 801,
+    "celt_only": 801,
+    "configs": [
+      31
+    ]
+  },
+  {
+    "file": "strings-brahms-opus-320.opus",
+    "packets": 801,
+    "celt_only": 801,
+    "configs": [
+      31
+    ]
+  }
+]

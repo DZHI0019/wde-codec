@@ -1,0 +1,47 @@
+{
+  "status": "PREPARED_NOT_LISTENER_TESTED",
+  "blank_score_rows": 25,
+  "participants": 0,
+  "cases": [
+    {
+      "clip": "jazz-vibeace",
+      "arms": 5,
+      "frames": 352800,
+      "peak_max": 0.10238959929197058,
+      "rms_spread": 3.9592612626274115e-07,
+      "hidden_reference_matches": true
+    },
+    {
+      "clip": "narration-garth",
+      "arms": 5,
+      "frames": 352800,
+      "peak_max": 0.12588885158848842,
+      "rms_spread": 8.667355718555703e-08,
+      "hidden_reference_matches": true
+    },
+    {
+      "clip": "narration-heather",
+      "arms": 5,
+      "frames": 352800,
+      "peak_max": 0.12588885158848842,
+      "rms_spread": 8.020326519413146e-08,
+      "hidden_reference_matches": true
+    },
+    {
+      "clip": "singing-amazing-grace",
+      "arms": 5,
+      "frames": 352800,
+      "peak_max": 0.12588885158848842,
+      "rms_spread": 5.5433423386958e-07,
+      "hidden_reference_matches": true
+    },
+    {
+      "clip": "strings-brahms",
+      "arms": 5,
+      "frames": 352800,
+      "peak_max": 0.12588885158848842,
+      "rms_spread": 5.104913016126811e-07,
+      "hidden_reference_matches": true
+    }
+  ]
+}

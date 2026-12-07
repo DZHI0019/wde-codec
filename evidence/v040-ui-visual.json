@@ -1,0 +1,377 @@
+{
+  "engine": "chromium",
+  "browser_version": "158.0.8127.0",
+  "status": "PASS",
+  "cases": [
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "loaded_fonts": [
+        true,
+        true,
+        true
+      ],
+      "min_control_height": 44,
+      "min_control_width": 62,
+      "contrast_ratios": {
+        "foreground/background": 18.035,
+        "card-foreground/card": 16.108,
+        "muted-foreground/card": 6.573,
+        "muted-foreground/muted": 5.689,
+        "muted-foreground/primary": 6.235,
+        "on-accent/accent": 7.835,
+        "on-primary/primary": 15.987,
+        "accent/primary": 7.016,
+        "ring/background": 18.869
+      },
+      "keyboard_focus": [
+        {
+          "id": "skip-link",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "ref",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "demo",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "profileChoice",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "reviewResult",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "file",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "clearCodec",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "source",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "seek",
+          "outline": 3,
+          "visible": true
+        }
+      ],
+      "reduced_motion": true,
+      "external_requests": 0,
+      "text_scale_200": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "loaded_fonts": [
+        true,
+        true,
+        true
+      ],
+      "min_control_height": 44,
+      "min_control_width": 62,
+      "contrast_ratios": {
+        "foreground/background": 18.035,
+        "card-foreground/card": 16.108,
+        "muted-foreground/card": 6.573,
+        "muted-foreground/muted": 5.689,
+        "muted-foreground/primary": 6.235,
+        "on-accent/accent": 7.835,
+        "on-primary/primary": 15.987,
+        "accent/primary": 7.016,
+        "ring/background": 18.869
+      },
+      "keyboard_focus": [
+        {
+          "id": "skip-link",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "ref",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "demo",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "profileChoice",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "reviewResult",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "file",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "clearCodec",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "source",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "seek",
+          "outline": 3,
+          "visible": true
+        }
+      ],
+      "reduced_motion": true,
+      "external_requests": 0,
+      "text_scale_200": false
+    },
+    {
+      "viewport": [
+        1024,
+        768
+      ],
+      "loaded_fonts": [
+        true,
+        true,
+        true
+      ],
+      "min_control_height": 44,
+      "min_control_width": 62,
+      "contrast_ratios": {
+        "foreground/background": 18.035,
+        "card-foreground/card": 16.108,
+        "muted-foreground/card": 6.573,
+        "muted-foreground/muted": 5.689,
+        "muted-foreground/primary": 6.235,
+        "on-accent/accent": 7.835,
+        "on-primary/primary": 15.987,
+        "accent/primary": 7.016,
+        "ring/background": 18.869
+      },
+      "keyboard_focus": [
+        {
+          "id": "skip-link",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "ref",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "demo",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "profileChoice",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "reviewResult",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "file",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "clearCodec",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "source",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "seek",
+          "outline": 3,
+          "visible": true
+        }
+      ],
+      "reduced_motion": true,
+      "external_requests": 0,
+      "text_scale_200": false
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "loaded_fonts": [
+        true,
+        true,
+        true
+      ],
+      "min_control_height": 44,
+      "min_control_width": 62,
+      "contrast_ratios": {
+        "foreground/background": 18.035,
+        "card-foreground/card": 16.108,
+        "muted-foreground/card": 6.573,
+        "muted-foreground/muted": 5.689,
+        "muted-foreground/primary": 6.235,
+        "on-accent/accent": 7.835,
+        "on-primary/primary": 15.987,
+        "accent/primary": 7.016,
+        "ring/background": 18.869
+      },
+      "keyboard_focus": [
+        {
+          "id": "skip-link",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "ref",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "demo",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "profileChoice",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "reviewResult",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "file",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "clearCodec",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "source",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "seek",
+          "outline": 3,
+          "visible": true
+        }
+      ],
+      "reduced_motion": true,
+      "external_requests": 0,
+      "text_scale_200": false
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "loaded_fonts": [
+        true,
+        true,
+        true
+      ],
+      "min_control_height": 44,
+      "min_control_width": 62,
+      "contrast_ratios": {
+        "foreground/background": 18.035,
+        "card-foreground/card": 16.108,
+        "muted-foreground/card": 6.573,
+        "muted-foreground/muted": 5.689,
+        "muted-foreground/primary": 6.235,
+        "on-accent/accent": 7.835,
+        "on-primary/primary": 15.987,
+        "accent/primary": 7.016,
+        "ring/background": 18.869
+      },
+      "keyboard_focus": [
+        {
+          "id": "skip-link",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "ref",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "demo",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "profileChoice",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "reviewResult",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "file",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "clearCodec",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "source",
+          "outline": 3,
+          "visible": true
+        },
+        {
+          "id": "seek",
+          "outline": 3,
+          "visible": true
+        }
+      ],
+      "reduced_motion": true,
+      "external_requests": 0,
+      "text_scale_200": false
+    }
+  ]
+}
