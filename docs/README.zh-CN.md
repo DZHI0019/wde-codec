@@ -13,6 +13,8 @@ wdε 的内部魔数为 WDE2，文件扩展名为 `.wdε`（希腊小写 ε）�
 
 [静态网页部署说明](DEPLOYMENT.zh-CN.md)（GitHub Pages / 腾讯 EdgeOne Pages）。
 
+独立的标准 MP3 CBR 原生 LAME 研究实现（含可选 extreme）见 [标准 MP3 研究](../research/standard_mp3/README.zh-CN.md)。当前网页仅支持 WDE2，不包含 MP3 编码。
+
 ## Python CLI
 
 ```sh
